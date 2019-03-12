@@ -1,1 +1,1 @@
-Welcome to the fivetouch-2.0 wiki!
+https://github.com/FiveTechSoft/fivetouch/wiki
